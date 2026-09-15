@@ -23,7 +23,7 @@ Currently at **CorpSystem**, contributing to a production-grade ERP platform —
 
 ### Languages
 
-* TypeScript (Node.js)
+* TypeScript/JavaScript (Node.js)
 * Python
 * Rust
 
