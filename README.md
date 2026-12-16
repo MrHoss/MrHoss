@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Daniel Souza
 
-**Software Engineer from Brazil 🇧🇷** building reliable software end to end — from backend systems and APIs to fullstack applications, infrastructure, and AI-powered automation.
+**Full-Stack Software Engineer from Brazil 🇧🇷**
 
-With 5+ years of experience, I work on production systems where performance, reliability, maintainability, and practical engineering decisions matter.
+I build and improve software systems end to end, from backend architecture and APIs to web applications, integrations, and infrastructure.
 
-Currently at **CorpSystem**, working on an ERP platform with Python, Django REST Framework, and MySQL. My work includes database optimization, distributed locking, memory-efficient report generation, CI/CD, containerized deployments, and integrations with financial and tax services.
+With **5+ years of professional experience**, I've worked on production systems across ERP platforms, customer service automation, business integrations, and web applications. My experience includes solving performance bottlenecks, improving system reliability, modernizing existing codebases, and delivering maintainable solutions to real-world engineering challenges.
 
-I also continue contributing to **Solubot**, an event-driven customer service automation platform integrating WhatsApp, social networks, and AI services.
+My background combines full-stack development with strong experience in backend engineering, databases, distributed systems, and infrastructure. I enjoy understanding complex systems, identifying practical improvements, and building solutions that remain reliable as they evolve.
 
 🌎 **Open to remote opportunities worldwide.**
 
@@ -14,13 +14,13 @@ I also continue contributing to **Solubot**, an event-driven customer service au
 
 ## 🚀 Core Expertise
 
-- **Backend Engineering:** REST APIs, business logic, integrations, and distributed systems.
-- **Performance Engineering:** SQL optimization, database indexing, N+1 elimination, memory optimization, and efficient data processing.
-- **System Architecture:** Modular design, event-driven systems, extensible workflows, and pragmatic architectural decisions.
-- **Fullstack Development:** Building complete web applications, from APIs and persistence to user interfaces.
-- **Infrastructure & DevOps:** Docker, Linux, CI/CD, production deployments, monitoring, and debugging.
-- **AI & Automation:** LLM integrations, chatbots, workflow automation, and web scraping.
-- **Legacy Systems:** Understanding existing codebases, identifying bottlenecks, and improving production systems incrementally.
+- **Full-Stack Development:** Designing and building complete web applications, from backend services and data models to responsive user interfaces.
+- **Backend Engineering:** REST APIs, business logic, integrations, asynchronous processing, and distributed systems.
+- **Performance & Optimization:** SQL optimization, indexing, N+1 elimination, memory management, and efficient data processing.
+- **System Architecture:** Modular design, event-driven systems, extensible workflows, and maintainable application architecture.
+- **Infrastructure & DevOps:** Docker, Linux, CI/CD, cloud deployments, production troubleshooting, and system observability.
+- **Integrations & Automation:** Third-party APIs, messaging platforms, workflow automation, and AI-powered applications.
+- **Legacy Modernization:** Understanding existing codebases, identifying technical bottlenecks, and improving systems incrementally.
 
 ---
 
@@ -36,21 +36,23 @@ I also continue contributing to **Solubot**, an event-driven customer service au
 - Node.js, Express.js, NestJS
 - Django, Django REST Framework, FastAPI, Flask
 - Actix Web
-- SQLAlchemy, Sequelize, Prisma, TypeORM, Diesel.rs
+- SQLAlchemy, Prisma, Sequelize, TypeORM, Diesel.rs
+
+### Frontend & Full-Stack
+- React, Next.js
+- Tailwind CSS, Material UI
+- HTML, CSS
+- Tauri, Electron
 
 ### Databases & Data Processing
 - PostgreSQL, MySQL, MariaDB, SQLite
 - MongoDB, Firebase, Redis
 - Query optimization, indexing, batch processing, and data integrity
 
-### Fullstack & Desktop
-- React, Next.js, Tailwind CSS
-- Tauri, Electron, Qt, GTK
-
 ### Infrastructure & DevOps
-- Docker, Linux, Windows Server
+- Docker, Linux, Bash
 - Google Cloud Platform (GCP), Cloud VPS
-- Rancher, Portainer, Nginx, Bash
+- Rancher, Portainer, Nginx
 - Git, GitHub, GitLab CI/CD
 - Sentry, Celery
 
@@ -58,46 +60,56 @@ I also continue contributing to **Solubot**, an event-driven customer service au
 - REST APIs, WebSockets
 - Meta APIs, WhatsApp Business API
 - RD Station, Movidesk, Typebot
-- OpenAI, LLMs, chatbots, and workflow automation
+- OpenAI, LLM integrations, chatbots
 - Selenium, Puppeteer, web scraping
 
 ---
 
 ## 🧪 Engineering Case Studies
 
-Real production problems I've worked on, with a focus on measurable improvements and practical solutions.
+Real-world engineering challenges I've worked on, focusing on practical solutions, performance improvements, and maintainability.
 
-| Challenge | Approach |
+| Challenge | Solution & Impact |
 |---|---|
 | Dashboard queries taking ~20 seconds | SQL optimization and database-side aggregation, reducing response time to under 1 second |
 | Duplicate processing across concurrent requests | Distributed locking with Redis |
-| Excessive database queries | Eliminating N+1 query patterns |
-| High memory consumption at startup | Lazy imports for expensive dependencies |
+| Excessive database queries | Identifying and eliminating N+1 query patterns |
+| High memory consumption during application startup | Lazy loading of expensive dependencies |
 | Celery workers crashing during report generation | Streaming data processing instead of loading entire reports into memory |
-| Large WhatsApp message imports | Batch processing to reduce database pressure and transaction overhead |
-| Rigid chatbot architecture | Refactoring into an extensible workflow engine |
-| MySQL-specific application dependencies | Migrating the database and application code to PostgreSQL |
+| Large WhatsApp message imports | Asynchronous batch processing with real-time progress updates |
+| Rigid chatbot architecture | Refactoring into a more extensible workflow engine |
+| MySQL-specific application dependencies | Database and application migration to PostgreSQL |
 
-Explore the full case studies on my [portfolio](https://danielsouza-portfolio.vercel.app/).
+Explore detailed engineering case studies on my [portfolio](https://danielsouza-portfolio.vercel.app/).
 
 ---
 
-## 📦 Featured Projects
+## 📦 Selected Projects & Professional Work
 
-### CorpERP — Backend
-Production ERP backend supporting financial operations, inventory management, and tax document issuance integrations.
+### CorpERP
+Backend development for an ERP platform supporting business operations, financial management, inventory, and tax document integrations.
 
 **Stack:** Python · Django REST Framework · MySQL · Redis · Docker · GCP
 
 ### Solubot
-Event-driven, multi-service customer service platform connecting WhatsApp, Facebook, Instagram, and web chat. Supports messaging, scheduling, campaigns, chatbots, and AI-powered automation.
+Customer service automation platform integrating WhatsApp Business, Facebook, Instagram, web chat, and AI services.
 
-**Stack:** TypeScript · JavaScript · PostgreSQL · MySQL · WebSockets · Meta APIs · OpenAI
+Co-developed and continuously improved as part of an ongoing consulting engagement, contributing to its architecture, integrations, automation workflows, and application modernization.
+
+Key areas include:
+- Event-driven messaging and asynchronous processing.
+- WhatsApp Business and Meta API integrations.
+- Chatbot and workflow automation.
+- Campaign scheduling and bulk contact processing.
+- Real-time communication through WebSockets.
+- AI-powered customer service integrations.
+
+**Stack:** TypeScript · JavaScript · React · PostgreSQL · MySQL · WebSockets · Meta APIs · OpenAI
 
 ### devAPI
-REST API built on top of Solubot's core, allowing client systems to integrate with WhatsApp and manage messages through a dashboard.
+REST API built around Solubot's core services, enabling external applications to integrate with WhatsApp messaging and manage communications through a dedicated dashboard.
 
-**Stack:** TypeScript · JavaScript · PostgreSQL · MySQL
+**Stack:** TypeScript · JavaScript · Node.js · PostgreSQL · MySQL
 
 ### History Maker
 A narrative generation platform built with Next.js and AI-powered content generation.
@@ -105,13 +117,14 @@ A narrative generation platform built with Next.js and AI-powered content genera
 **Stack:** TypeScript · Next.js · React · Tailwind CSS
 
 ### Open Source & Technical Projects
-- **[hawx-patch](https://github.com/MrHoss/hawx-patch):** Fixes HLSL shader compilation errors and a black-screen hang in Tom Clancy's H.A.W.X. on Linux with Wine/Proton.
+
+- **[hawx-patch](https://github.com/MrHoss/hawx-patch):** Fixes HLSL shader compilation issues and a black-screen hang in Tom Clancy's H.A.W.X. on Linux using Wine/Proton.
 - **[onion_scraper](https://github.com/MrHoss):** Multithreaded Tor onion-service scanner written in Rust.
 - **[rust-sensor](https://github.com/MrHoss):** Lightweight CLI for monitoring CPU, memory, disk, and network usage.
 - **[wastories](https://github.com/MrHoss):** Automatically splits long videos into 30-second segments for WhatsApp Stories.
 - **[Kloudan](https://github.com/MrHoss):** Lightweight cloud storage service built with Rust.
 
-Check out more projects on [GitHub](https://github.com/MrHoss).
+More projects and experiments are available on [GitHub](https://github.com/MrHoss).
 
 ---
 
@@ -126,6 +139,8 @@ Check out more projects on [GitHub](https://github.com/MrHoss).
 - **Reliability through observability and validation.**
 - **Incremental improvements over unnecessary rewrites.**
 
+I also value collaborative development, clear communication, code reviews, automated testing, and continuously improving engineering practices.
+
 ---
 
 ## 🌐 Contact & Links
@@ -137,7 +152,7 @@ Check out more projects on [GitHub](https://github.com/MrHoss).
 - ✈️ **Telegram:** [@mrhoss5263](https://t.me/mrhoss5263)
 - 🐙 **GitHub:** [github.com/MrHoss](https://github.com/MrHoss)
 
-**Interested in remote Software Engineer opportunities** involving backend engineering, fullstack development, integrations, distributed systems, infrastructure, or AI automation.
+**Open to remote Full-Stack and Software Engineering opportunities worldwide**, particularly involving web applications, backend systems, integrations, distributed systems, infrastructure, and automation.
 
 ---
 
